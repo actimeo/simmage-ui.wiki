@@ -19,4 +19,4 @@
      * _module-name_-form.component.html : 
            - add new inputs/selector/checkbox/etc... to match the formControls created before
      * admin.routing.ts : 
-           - add a new path to match the new module (__path__ name must be "_module-name_" ; __loadChildren__ must be "app/admin/_module-name_/_module-name_.module#__ModuleName__Module")
+           - add a new path to match the new module (__path__ name must be "_module-name_" ; __loadChildren__ must be "app/admin/_module-name_/_module-name_.module#ModuleNameModule")
