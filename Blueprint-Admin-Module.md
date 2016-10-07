@@ -22,3 +22,4 @@
            - add a new path to match the new module (__path__ name must be "_module-name_" ; __loadChildren__ must be "app/admin/_module-name_/_module-name_.module#*ModuleName*Module")
      * all files ending with .spec.ts : 
            - update all tests files to match the calls defined in _module-name_.service.ts file
+           - be aware of field names !
