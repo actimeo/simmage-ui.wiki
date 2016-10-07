@@ -1,5 +1,5 @@
 - To create a new module for the admin side, use the following command : 
-     * ng g(enerate) admin-module admin/_module-name_
+     * [ ] ng g(enerate) admin-module admin/_module-name_
 
 - Bellow is the list of the files which need to be modified : 
      * _module-name_.service.ts : 
